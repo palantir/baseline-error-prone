@@ -98,9 +98,9 @@ com.netflix.nebula:nebula-test:12.1.0 (2 constraints: cb1d802c)
 
 com.palantir.conjure.java:conjure-lib:8.106.0 (1 constraints: 7105d240)
 
-com.palantir.conjure.java.api:errors:2.84.0 (2 constraints: 7721e8b1)
+com.palantir.conjure.java.api:errors:2.85.0 (2 constraints: 7821ebb1)
 
-com.palantir.conjure.java.api:test-utils:2.84.0 (1 constraints: 4005573b)
+com.palantir.conjure.java.api:test-utils:2.85.0 (1 constraints: 41055a3b)
 
 com.palantir.conjure.java.runtime:conjure-java-annotations:8.34.0 (1 constraints: 4105673b)
 
