@@ -128,9 +128,9 @@ com.palantir.safe-logging:safe-logging:3.22.0 (9 constraints: d788ecf5)
 
 com.palantir.tokens:auth-tokens:4.15.0 (2 constraints: 5d15d3da)
 
-com.palantir.tritium:tritium-ids:0.145.0 (1 constraints: fe0f9aa6)
+com.palantir.tritium:tritium-ids:0.146.0 (1 constraints: fe0f9aa6)
 
-com.palantir.tritium:tritium-registry:0.145.0 (1 constraints: 6c05a740)
+com.palantir.tritium:tritium-registry:0.146.0 (1 constraints: 6d05aa40)
 
 commons-io:commons-io:2.22.0 (2 constraints: 0c1f938c)
 
