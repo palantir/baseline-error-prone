@@ -114,17 +114,17 @@ com.palantir.gradle.plugintesting:plugin-testing-core:0.81.0 (2 constraints: 121
 
 com.palantir.ri:resource-identifier:2.27.0 (2 constraints: 5f15feda)
 
-com.palantir.safe-logging:logger:3.22.0 (3 constraints: c521d6d8)
+com.palantir.safe-logging:logger:3.23.0 (3 constraints: c6212cd9)
 
-com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
+com.palantir.safe-logging:logger-slf4j:3.23.0 (1 constraints: 330e9450)
 
-com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
+com.palantir.safe-logging:logger-spi:3.23.0 (2 constraints: 751eaeb0)
 
-com.palantir.safe-logging:preconditions:3.22.0 (8 constraints: 56760584)
+com.palantir.safe-logging:preconditions:3.23.0 (8 constraints: 5876d285)
 
-com.palantir.safe-logging:preconditions-assertj:3.22.0 (1 constraints: 39053f3b)
+com.palantir.safe-logging:preconditions-assertj:3.23.0 (1 constraints: 3a05423b)
 
-com.palantir.safe-logging:safe-logging:3.22.0 (9 constraints: d788ecf5)
+com.palantir.safe-logging:safe-logging:3.23.0 (9 constraints: dc886df9)
 
 com.palantir.tokens:auth-tokens:4.15.0 (2 constraints: 5d15d3da)
 
